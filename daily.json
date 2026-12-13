@@ -1,29 +1,254 @@
 {
-	"2026-05-24" : {
-		"word-tr": "eski",
-		"word-en": "ache" 
-	},"2026-05-25" : {
-		"word-tr": "akli",
-		"word-en": "monk" 
-	},"2026-05-26" : {
-		"word-tr": "laçka",
-		"word-en": "peso" 
-	},"2026-05-27" : {
-		"word-tr": "mitoz",
-		"word-en": "rare" 
-	},"2026-05-28" : {
-		"word-tr": "palet",
-		"word-en": "blast" 
-	},"2026-05-29" : {
-		"word-tr": "rahat",
-		"word-en": "rainy" 
-	},"2026-05-30" : {
-		"word-tr": "kaşkol",
-		"word-en": "stink" 
-	},"2026-05-31" : {
-		"word-tr": "perçin",
-		"word-en": "savage" 
-	},
-	"ads_enabled": true,
-	"ad_frequency": 4
+  "ads_enabled": true,
+  "ad_frequency": 4,
+  "2026-12-13": {
+    "word-tr": "rüşvet",
+    "word-en": "cardo",
+    "hint-tr": "İpucu: Yaptırılmak istenen bir işte yasa dışı kolaylık ve çabukluk sağlanması için bir kimseye mal veya para olarak sağlanan çıkar."
+  },
+  "2026-12-14": {
+    "word-tr": "hüzzam",
+    "word-en": "lawyer",
+    "hint-tr": "İpucu: Klasik Türk müziğinde segâh perdesinde bir makam."
+  },
+  "2026-12-15": {
+    "word-tr": "kimyon",
+    "word-en": "beamed",
+    "hint-tr": "İpucu: Maydanozgillerden, 50 santimetre yüksekliğinde, beyaz veya pembe çiçekli, bir yıllık, güzel kokulu ve otsu bir bitki (Cuminum cyminum)."
+  },
+  "2026-12-16": {
+    "word-tr": "yekdü",
+    "word-en": "timber",
+    "hint-tr": "İpucu: Zarla oynanan oyunlarda, atılan zarlardan birinin bir, öbürünün iki benekli olan yüzünün üste gelmesi."
+  },
+  "2026-12-17": {
+    "word-tr": "hokka",
+    "word-en": "twist",
+    "hint-tr": "İpucu: Metal, cam veya topraktan yapılmış küçük kap."
+  },
+  "2026-12-18": {
+    "word-tr": "mahcur",
+    "word-en": "squire",
+    "hint-tr": "İpucu: Kısıtlı anlamına gelir."
+  },
+  "2026-12-19": {
+    "word-tr": "yaslı",
+    "word-en": "create",
+    "hint-tr": "İpucu: Yas tutan (kimse)."
+  },
+  "2026-12-20": {
+    "word-tr": "Şinto",
+    "word-en": "behold",
+    "hint-tr": "İpucu: Doğaya ve atalar kültüne önem vermesiyle tanınan Japonların inanç sistemi."
+  },
+  "2026-12-21": {
+    "word-tr": "kravat",
+    "word-en": "remade",
+    "hint-tr": "İpucu: Bir ucu ince, diğer ucu daha geniş, gömlek yakasının altından geçirilerek önde üçgen biçiminde bağlanan, özel kumaştan yapılan giysi..."
+  },
+  "2026-12-22": {
+    "word-tr": "okuntu",
+    "word-en": "craven",
+    "hint-tr": "İpucu: Küçük armağanlarla yapılan düğün çağrısı."
+  },
+  "2026-12-23": {
+    "word-tr": "geçek",
+    "word-en": "storm",
+    "hint-tr": "İpucu: Çok geçilen yer, işlek yol."
+  },
+  "2026-12-24": {
+    "word-tr": "ışıtım",
+    "word-en": "french",
+    "hint-tr": "İpucu: İçine yağ konularak ucundaki fitil sayesinde ışık elde edilen kandil."
+  },
+  "2026-12-25": {
+    "word-tr": "ermek",
+    "word-en": "barger",
+    "hint-tr": "İpucu: Bir şeye erişmek, ulaşmak."
+  },
+  "2026-12-26": {
+    "word-tr": "yüzmek",
+    "word-en": "balsam",
+    "hint-tr": "İpucu: Kol, bacak, yüzgeç vb. organların özel hareketleriyle su yüzeyinde veya su içinde ilerlemek, durmak."
+  },
+  "2026-12-27": {
+    "word-tr": "tutuk",
+    "word-en": "happen",
+    "hint-tr": "İpucu: Akıcı, rahat konuşamayan."
+  },
+  "2026-12-28": {
+    "word-tr": "gövem",
+    "word-en": "newly",
+    "hint-tr": "İpucu: Sığırlara dadanan zar kanatlı bir tür sinek."
+  },
+  "2026-12-29": {
+    "word-tr": "ölgün",
+    "word-en": "sault",
+    "hint-tr": "İpucu: Diriliği, canlılığı, tazeliği kalmamış."
+  },
+  "2026-12-30": {
+    "word-tr": "nöbet",
+    "word-en": "limbed",
+    "hint-tr": "İpucu: Sıra ile belirli süre bir yeri bekleme işi."
+  },
+  "2026-12-31": {
+    "word-tr": "evcil",
+    "word-en": "saline",
+    "hint-tr": "İpucu: Eve ve insana alışmış, kendisinden yararlanılabilen (hayvan)."
+  },
+  "2027-01-01": {
+    "word-tr": "aşikâr",
+    "word-en": "girder",
+    "hint-tr": "İpucu: Belli (II) anlamına gelir."
+  },
+  "2027-01-02": {
+    "word-tr": "sensen",
+    "word-en": "louvre",
+    "hint-tr": "İpucu: Ağızdaki kokuları gidermek için çiğnenen baharlı bir madde."
+  },
+  "2027-01-03": {
+    "word-tr": "ısrar",
+    "word-en": "spray",
+    "hint-tr": "İpucu: Direnme, ayak direme, üsteleme, üstünde durma."
+  },
+  "2027-01-04": {
+    "word-tr": "gümüşi",
+    "word-en": "suture",
+    "hint-tr": "İpucu: Gümüş rengi anlamına gelir."
+  },
+  "2027-01-05": {
+    "word-tr": "asker",
+    "word-en": "flinch",
+    "hint-tr": "İpucu: Orduda görev yapan erden generale kadar herkes."
+  },
+  "2027-01-06": {
+    "word-tr": "yuvar",
+    "word-en": "salvia",
+    "hint-tr": "İpucu: Organizmadaki kan, lenf, süt vb. sıvılarda bulunan, genellikle yuvarlak veya oval küçük cisim."
+  },
+  "2027-01-07": {
+    "word-tr": "gerede",
+    "word-en": "cheek",
+    "hint-tr": "İpucu: Bolu iline bağlı ilçelerden biri."
+  },
+  "2027-01-08": {
+    "word-tr": "ovulma",
+    "word-en": "modena",
+    "hint-tr": "İpucu: Ovulmak işi."
+  },
+  "2027-01-09": {
+    "word-tr": "yanal",
+    "word-en": "midget",
+    "hint-tr": "İpucu: Yanda olan, yana düşen."
+  },
+  "2027-01-10": {
+    "word-tr": "kaçar",
+    "word-en": "flying",
+    "hint-tr": "İpucu: Kaç soru sıfatının üleştirme biçimi."
+  },
+  "2027-01-11": {
+    "word-tr": "şıngıl",
+    "word-en": "exhale",
+    "hint-tr": "İpucu: Bir salkımı oluşturan küçük salkımlardan her biri."
+  },
+  "2027-01-12": {
+    "word-tr": "alarm",
+    "word-en": "senior",
+    "hint-tr": "İpucu: Bir uyarıyı, bir tehlikeyi bildirmek için verilen işaret."
+  },
+  "2027-01-13": {
+    "word-tr": "şoför",
+    "word-en": "purdah",
+    "hint-tr": "İpucu: Sürücü (I) anlamına gelir."
+  },
+  "2027-01-14": {
+    "word-tr": "enişte",
+    "word-en": "depict",
+    "hint-tr": "İpucu: Bir kimsenin kız kardeşinin veya kadın hısımlarından birinin kocası."
+  },
+  "2027-01-15": {
+    "word-tr": "koster",
+    "word-en": "scaler",
+    "hint-tr": "İpucu: Kıyı limanları arasında sefer yapmak üzere inşa edilmiş ve donatılmış küçük yük gemisi."
+  },
+  "2027-01-16": {
+    "word-tr": "üşümek",
+    "word-en": "heathy",
+    "hint-tr": "İpucu: Isı yokluğundan, azlığından veya ısı kaybından etkilenmek, soğuğun etkisini duymak."
+  },
+  "2027-01-17": {
+    "word-tr": "tezyit",
+    "word-en": "dreary",
+    "hint-tr": "İpucu: Artırma anlamına gelir."
+  },
+  "2027-01-18": {
+    "word-tr": "kızgın",
+    "word-en": "lodge",
+    "hint-tr": "İpucu: Çok ısınmış, ısıtılmış veya kızdırılmış."
+  },
+  "2027-01-19": {
+    "word-tr": "sumsuk",
+    "word-en": "sontag",
+    "hint-tr": "İpucu: Yumruk anlamına gelir."
+  },
+  "2027-01-20": {
+    "word-tr": "sonat",
+    "word-en": "apogee",
+    "hint-tr": "İpucu: Bir veya iki çalgı için yazılmış, üç veya dört bölümden oluşan müzik eseri."
+  },
+  "2027-01-21": {
+    "word-tr": "ayırt",
+    "word-en": "tapir",
+    "hint-tr": "İpucu: Fark anlamına gelir."
+  },
+  "2027-01-22": {
+    "word-tr": "üyelik",
+    "word-en": "mickle",
+    "hint-tr": "İpucu: Üye olma durumu."
+  },
+  "2027-01-23": {
+    "word-tr": "horst",
+    "word-en": "spark",
+    "hint-tr": "İpucu: Çöküntü sonucu oluşmuş ova ve havzaların çevresinde yükselen dağlık alan."
+  },
+  "2027-01-24": {
+    "word-tr": "mucit",
+    "word-en": "plover",
+    "hint-tr": "İpucu: Yeni bir buluş ortaya koyan, icat eden kimse."
+  },
+  "2027-01-25": {
+    "word-tr": "kromaj",
+    "word-en": "reject",
+    "hint-tr": "İpucu: Metal yüzeyleri kromla kaplama işlemi."
+  },
+  "2027-01-26": {
+    "word-tr": "saymak",
+    "word-en": "jesuit",
+    "hint-tr": "İpucu: Bir şeyin kaç tane olduğunu anlamak için bunları birer birer elden veya gözden geçirmek, sayısını bulmak."
+  },
+  "2027-01-27": {
+    "word-tr": "ütopik",
+    "word-en": "tried",
+    "hint-tr": "İpucu: Hayalî anlamına gelir."
+  },
+  "2027-01-28": {
+    "word-tr": "terki",
+    "word-en": "silken",
+    "hint-tr": "İpucu: Eyerin arka bölümü."
+  },
+  "2027-01-29": {
+    "word-tr": "bekçi",
+    "word-en": "column",
+    "hint-tr": "İpucu: Bir şeyi veya bir yeri bekleyip korumakla görevli kimse."
+  },
+  "2027-01-30": {
+    "word-tr": "sönme",
+    "word-en": "shirky",
+    "hint-tr": "İpucu: Sönmek işi."
+  },
+  "2027-01-31": {
+    "word-tr": "otoban",
+    "word-en": "pilot",
+    "hint-tr": "İpucu: Otoyol anlamına gelir."
+  }
 }
