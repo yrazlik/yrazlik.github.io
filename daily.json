@@ -1,11 +1,6 @@
 {
   "ads_enabled": true,
   "ad_frequency": 4,
-  "2026-12-23": {
-    "word-tr": "geçek",
-    "word-en": "storm",
-    "hint-tr": "İpucu: Çok geçilen yer, işlek yol."
-  },
   "2026-12-24": {
     "word-tr": "ışıtım",
     "word-en": "french",
