@@ -1,11 +1,6 @@
 {
   "ads_enabled": true,
   "ad_frequency": 4,
-  "2026-12-31": {
-    "word-tr": "evcil",
-    "word-en": "saline",
-    "hint-tr": "İpucu: Eve ve insana alışmış, kendisinden yararlanılabilen (hayvan)."
-  },
   "2027-01-01": {
     "word-tr": "aşikâr",
     "word-en": "girder",
